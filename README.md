@@ -1,6 +1,6 @@
 # MY CSS PROJECT
 
-To ensure if there is some increament in your knowledge, these type of small projects are perfect to test your knowledge..
+To ensure if there is some increament in your knowledge, these small projects are perfect to test your knowledge..
 
 # Amazon Type Simple CSS
 
